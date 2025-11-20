@@ -1,0 +1,71 @@
+/* การ์ดบุคลากร */
+.teacher-card {
+  max-width: 900px;
+  margin-top: 2rem;
+  background-color: var(--card-bg-color);
+  border-radius: 8px;
+  padding: 1.5rem 2rem;
+  color: var(--text-color);
+  border: 1px solid var(--card-border-color);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+/* การ์ดผลงานวิจัย */
+.teacher-research {
+  max-width: 900px;
+  margin-top: 2rem;
+  background-color: var(--card-bg-color);
+  box-shadow: 0 0 12px rgb(0 0 0 / 0.1);
+  border-radius: 8px;
+  padding: 1.5rem 2rem;
+  color: var(--text-color);
+  transition: all 0.3s ease;
+}
+
+/* ลิงก์ในการ์ด */
+.teacher-research a,
+.teacher-card a {
+  color: var(--link-color);
+  text-decoration: none;
+}
+
+/* หัวข้อและข้อมูลที่อยู่ในการ์ด */
+h5, h6, p, em, label {
+  color: var(--text-color);
+}
+
+/* สำหรับโหมดมืด */
+body.dark-mode .teacher-card,
+body.dark-mode .teacher-research {
+  background-color: var(--card-bg-color); /* ใช้พื้นหลังจาก dark mode */
+  color: var(--text-color);  /* ใช้สีข้อความจาก dark mode */
+}
+
+/* สำหรับโหมดสว่าง */
+body.light-mode .teacher-card,
+body.light-mode .teacher-research {
+  background-color: var(--card-bg-color); /* ใช้พื้นหลังจาก light mode */
+  color: var(--text-color);  /* ใช้สีข้อความจาก light mode */
+}
+
+/* สำหรับการคัดลอกอีเมล */
+.copy-btn {
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 1px solid var(--link-color);
+  background-color: transparent;
+  color: var(--link-color);
+  padding: 0.25rem 0.75rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.copy-btn:hover {
+  background-color: var(--link-color);
+  color: #fff;
+  border-color: var(--link-color);
+}

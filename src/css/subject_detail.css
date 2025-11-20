@@ -1,0 +1,52 @@
+
+/* การ์ดที่แสดงรายละเอียดของรายวิชา */
+.card {
+  background-color: var(--card-bg-color);
+  color: var(--text-color);
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+}
+
+.card h3 {
+  color: var(--text-primary);
+}
+
+.card h5 {
+  color: var(--text-muted);
+}
+
+.card a {
+  color: var(--link-color);
+  text-decoration: none;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+
+/* ปรับสำหรับ dark mode */
+body.dark-mode .card {
+  background-color: var(--card-bg-color-dark);
+  color: var(--text-color-dark);
+}
+
+/* ปรับสำหรับ light mode */
+body.light-mode .card {
+  background-color: var(--card-bg-color-light);
+  color: var(--text-color-light);
+}
+
+/* ปรับลิงก์ */
+a {
+  color: var(--link-color);
+}
+
+a:hover {
+  color: var(--link-color-dark);
+}
+
+/* ปรับสำหรับหัวข้อ */
+h5, h6 {
+  color: var(--text-color);
+}

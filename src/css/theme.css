@@ -1,0 +1,135 @@
+/* Toggle Switch */
+.toggle-switch {
+  width: 80px;
+  height: 40px;
+  background-color: #38419d;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10px;
+  position: relative;
+  cursor: pointer;
+  border: 2px solid white;
+}
+
+.icon {
+  font-size: 18px;
+  z-index: 1;
+  color: white;
+}
+
+.switch-thumb {
+  position: absolute;
+  width: 35px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: white;
+  left: 2px;
+  transition: transform 0.3s ease;
+}
+
+.switch-thumb.dark {
+  transform: translateX(37px); /* เลื่อน thumb ไปทางขวา */
+}
+
+/* Theme Variables */
+:root {
+  --bg-color-light: #ffffff;
+  --card-bg-color-light: #ffffff;
+  --text-color-light: #222222;
+  --link-color-light: #0d6efd;
+  --btn-bg-color-light: #0d6efd;
+  --btn-text-color-light: #fff;
+
+  --bg-color-dark: #121212;
+  --card-bg-color-dark: #232323;
+  --text-color-dark: #989898;
+  --link-color-dark: #66b2ff;
+  --btn-bg-color-dark: #0d6efd;
+  --btn-text-color-dark: #fff;
+}
+
+/* Default Light Mode */
+body {
+  background-color: var(--bg-color-light);
+  color: var(--text-color-light);
+  transition: all 0.3s ease;
+}
+
+p, h2, h4, h5, .news-content p, .carousel-caption h5 {
+  color: var(--text-color);
+}
+
+.text-muted {
+  color: var(--text-muted-color) !important;
+}
+
+a {
+  color: var(--link-color-light);
+}
+
+.btn-outline-primary {
+  color: var(--btn-bg-color-light);
+  border-color: var(--btn-bg-color-light);
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--btn-bg-color-light);
+  color: var(--btn-text-color-light);
+}
+
+.teacher-card, .card, .card-people, .news-card {
+  background-color: var(--card-bg-color-light);
+  color: var(--text-color-light);
+  transition: all 0.3s ease;
+}
+
+/* Dark Mode */
+body.dark-mode {
+  background-color: var(--bg-color-dark);
+  color: var(--text-color-dark);
+}
+
+body.dark-mode .text-muted {
+  color: var(--text-muted-color-dark) !important;
+}
+
+body.dark-mode a {
+  color: var(--link-color-dark);
+}
+
+body.dark-mode .btn-outline-primary {
+  color: var(--btn-bg-color-dark);
+  border-color: var(--btn-bg-color-dark);
+}
+
+body.dark-mode .btn-outline-primary:hover {
+  background-color: var(--btn-bg-color-dark);
+  color: var(--btn-text-color-dark);
+}
+
+body.dark-mode .teacher-card, .body.dark-mode .card, .body.dark-mode .card-people, .body.dark-mode .news-card {
+  background-color: var(--card-bg-color-dark);
+  color: var(--text-color-dark);
+}
+
+/* Navigation Links */
+.nav-link {
+  color: var(--text-color-light);
+  transition: color 0.3s ease;
+}
+
+.nav-link.active {
+  background-color: var(--btn-bg-color-light);
+  color: var(--btn-text-color-light);
+  border-color: var(--btn-bg-color-light);
+}
+
+.nav-link:hover {
+  color: var(--btn-bg-color-light);
+}
+
+.nav-link:not(.active) {
+  color: var(--text-muted-color);
+}
